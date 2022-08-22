@@ -14,7 +14,7 @@ The virtual machine already has:
 ***
 
 `
-\#\#\# something commented
+&#35;&#35;&#35; something commented
 some other stuff
 normal text
 `
