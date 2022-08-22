@@ -3,7 +3,7 @@ Welcome to the 2208_ALU_R_big wiki!
 The main lab file bundle is available here (including PDF workbook file):
 * https://lib.accelebrate.com/202208_ArmyLogisticsUniv/R_Big_Data_Download.zip
 
-The virtual machine already has:
+## The virtual machine already has:
 * Windows 10 operating system
 * R 4.2.1 installed, which came from http://cran.r-project.org/
 * * Also installed Rtools 4.2, which came from https://cran.r-project.org/bin/windows/Rtools/ (this is optional - nothing we use requires it, but R will keep complaining it doesn't have RTools when you install packages)
