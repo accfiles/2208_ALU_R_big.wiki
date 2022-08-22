@@ -12,4 +12,5 @@ The virtual machine already has:
 * Microsoft Visual C++ 2010 SP1 Redistributable Package installed, which came from https://www.microsoft.com/en-us/download/details.aspx?id=26999
 
 ***
-
+Other R commands in [https://github.com/accfiles/2208_ALU_R_big/blob/main/R%20commands%20for%20ALU%20R%20Big%20Data%202022-08-22.txt](this text file).
+***
