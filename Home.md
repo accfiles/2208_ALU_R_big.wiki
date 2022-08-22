@@ -12,6 +12,8 @@ The virtual machine already has:
 * Microsoft Visual C++ 2010 SP1 Redistributable Package installed, which came from https://www.microsoft.com/en-us/download/details.aspx?id=26999
 
 ***
+
+`
 Open R and run these commands to install packages/etc (I did this for the VM - students can do this in class on their own machines, it will be indicated in the notebooks):
 **This is also attached as an R script**
 R commands below here:
@@ -121,5 +123,7 @@ df <- as.DataFrame(faithful)
 
 # Displays the first part of the SparkDataFrame
 head(df)
+
+`
 
 ***
