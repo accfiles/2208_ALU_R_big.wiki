@@ -15,6 +15,10 @@ The virtual machine already has:
 
 
 &#35;&#35;&#35; something commented
+### something commented
+\### something commented
+\#\#\# something commented
+
 some other stuff
 normal text
 
