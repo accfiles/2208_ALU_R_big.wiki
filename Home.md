@@ -13,17 +13,3 @@ The virtual machine already has:
 
 ***
 
-
-\### something commented
-
-\### something else commented
-
-\#\#\# something commented
-
-\#\#\# something else commented
-
-some other stuff
-normal text
-
-
-***
