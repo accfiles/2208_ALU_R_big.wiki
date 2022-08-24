@@ -3,6 +3,11 @@ Welcome to the 2208_ALU_R_big wiki!
 The main lab file bundle is available here (including PDF workbook file):
 * https://lib.accelebrate.com/202208_ArmyLogisticsUniv/R_Big_Data_Download.zip
 
+Additional files (updated Wed 8/24):
+* https://lib.accelebrate.com/202208_ArmyLogisticsUniv/setup/cluster_data.zip
+* https://lib.accelebrate.com/202208_ArmyLogisticsUniv/setup/VaccineCampaign.zip
+
+
 ## The virtual machine already has:
 * Windows 10 operating system
 * R 4.2.1 installed, which came from http://cran.r-project.org/
